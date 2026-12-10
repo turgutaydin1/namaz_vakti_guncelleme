@@ -1,8 +1,8 @@
 {
-    "versionCode":  5017,
-    "versionName":  "0.9.0+5017",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5017/NamazVakti-5017.apk",
-    "sha256":  "7d76babe158d22a476ef60761a88056c14757a08aa41601faae3d1cad53f2726",
-    "notes":  "Perşembe akşamı kandille Cuma gecesi birleşince ana sayfa kartında CUMA GECESİ yazar; Tebrik Paylaş listesine Cuma Günü eklendi.",
-    "publishedAt":  "2026-12-10T15:52:35Z"
+    "versionCode":  5018,
+    "versionName":  "0.9.0+5018",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5018/NamazVakti-5018.apk",
+    "sha256":  "4a8e731ee42a869eea1531677e184323053e8bce587d9dee4fb0afad98a0fdc4",
+    "notes":  "Başlığı sağa sola kaydırarak kayıtlı şehirler arasında geçiş (Geri al ile). Hareketli hava durumu: yağmur, kar, sis, güneş, gece efektleri; en yüksek/en düşük sıcaklık; dokununca hissedilen, nem, rüzgâr ve saatlik tahmin. Birden fazla dini gün çakışınca tebrik seçim penceresi.",
+    "publishedAt":  "2026-12-10T16:29:25Z"
 }
