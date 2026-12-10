@@ -1,8 +1,8 @@
 {
-    "versionCode":  5015,
-    "versionName":  "0.9.0+5015",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5015/NamazVakti-5015.apk",
-    "sha256":  "d7d0b2415753912679a36f4dea03e0df20e3cd4df0e798ffc51e331e1734ef1a",
-    "notes":  "Uygulama içi güncelleme eklendi (Ayarlar \u003e Güncellemeleri denetle). Alt menü ve Kur\u0027an okuma çubuğu yenilendi; hatim başlığı okunur hale geldi; e-kitap alt çubuğu normal okumayla aynı oldu; ana sayfa dini gün kartı mini tebrik tasarımında.",
-    "publishedAt":  "2026-12-10T13:17:23Z"
+    "versionCode":  5016,
+    "versionName":  "0.9.0+5016",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5016/NamazVakti-5016.apk",
+    "sha256":  "290efa43375e426a01e67522c9166d7d696fa3cd646036c8934c3f994c4873aa",
+    "notes":  "Alt menü inceldi (46); üç düğmeli telefonlarda menü sistem düğmelerinden ayrıldı. E-kitapta alt çubuk okurken gizlenir, dokununca gelir. Tesbih taneleri büyüdü. İstanbul/Kağıthane gibi eksik 134 ilçe eklendi (il merkezi vakti).",
+    "publishedAt":  "2026-12-10T15:22:27Z"
 }
