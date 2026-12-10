@@ -1,8 +1,8 @@
 {
-    "versionCode":  5018,
-    "versionName":  "0.9.0+5018",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5018/NamazVakti-5018.apk",
-    "sha256":  "4a8e731ee42a869eea1531677e184323053e8bce587d9dee4fb0afad98a0fdc4",
-    "notes":  "Başlığı sağa sola kaydırarak kayıtlı şehirler arasında geçiş (Geri al ile). Hareketli hava durumu: yağmur, kar, sis, güneş, gece efektleri; en yüksek/en düşük sıcaklık; dokununca hissedilen, nem, rüzgâr ve saatlik tahmin. Birden fazla dini gün çakışınca tebrik seçim penceresi.",
-    "publishedAt":  "2026-12-10T16:29:25Z"
+    "versionCode":  5019,
+    "versionName":  "0.9.0+5019",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5019/NamazVakti-5019.apk",
+    "sha256":  "3a01323d09bf96e50beb6b2d00598a6410ff8797d19eb652803e824f570caa15",
+    "notes":  "Okuma/Dinleme Planı\u0027na Hazır Planlar: her gün 1 sayfa Kur\u0027an, Meal, Kur\u0027an ve Meal, 1 cüz, Ramazan Hatmi, dinleme ve kütüphane (İlmihal, Akâid, Siyer, Kur\u0027an\u0027ı Tanıyalım) şablonları. Şehir değiştirince çıkan bildirim artık kendiliğinden kapanıyor.",
+    "publishedAt":  "2026-12-10T16:48:06Z"
 }
