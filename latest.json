@@ -1,0 +1,8 @@
+{
+    "versionCode":  5015,
+    "versionName":  "0.9.0+5015",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5015/NamazVakti-5015.apk",
+    "sha256":  "d7d0b2415753912679a36f4dea03e0df20e3cd4df0e798ffc51e331e1734ef1a",
+    "notes":  "Uygulama içi güncelleme eklendi (Ayarlar \u003e Güncellemeleri denetle). Alt menü ve Kur\u0027an okuma çubuğu yenilendi; hatim başlığı okunur hale geldi; e-kitap alt çubuğu normal okumayla aynı oldu; ana sayfa dini gün kartı mini tebrik tasarımında.",
+    "publishedAt":  "2026-12-10T13:17:23Z"
+}
