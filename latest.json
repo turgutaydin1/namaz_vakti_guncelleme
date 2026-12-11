@@ -1,8 +1,8 @@
 {
-    "versionCode":  5020,
-    "versionName":  "0.9.0+5020",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5020/NamazVakti-5020.apk",
-    "sha256":  "dea3916ac409e4c97ea99844cde409764fd2b21ef8605277f52fa04ddd813503",
-    "notes":  "Okuma/Dinleme Planı yenilendi: tek pencereden plan oluşturma, bitiş tarihi olmayan Serbest hedef, istediğiniz sure/ayet, cüz/sayfa veya konudan başlama, hazır planlarda Oluştur düğmesi ve sade plan kartları. Takvim artık Türkçe.",
-    "publishedAt":  "2026-12-10T20:21:30Z"
+    "versionCode":  5021,
+    "versionName":  "0.9.0+5021",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5021/NamazVakti-5021.apk",
+    "sha256":  "05a279a6f923cf1dbf2d6b87730d40eb9c24e54cc33fb5804b8fe846384e390f",
+    "notes":  "Kitap planları artık sayfa bazlı: İlmihal, Siyer, Akâid ve Kur\u0027an\u0027ı Tanıyalım için günlük sayfa hedefi, bugünkü pay ve sayfa ile ilerleme güncelleme.",
+    "publishedAt":  "2026-12-11T19:02:15Z"
 }
