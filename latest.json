@@ -1,8 +1,8 @@
 {
-    "versionCode":  5021,
-    "versionName":  "0.9.0+5021",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5021/NamazVakti-5021.apk",
-    "sha256":  "05a279a6f923cf1dbf2d6b87730d40eb9c24e54cc33fb5804b8fe846384e390f",
-    "notes":  "Kitap planları artık sayfa bazlı: İlmihal, Siyer, Akâid ve Kur\u0027an\u0027ı Tanıyalım için günlük sayfa hedefi, bugünkü pay ve sayfa ile ilerleme güncelleme.",
-    "publishedAt":  "2026-12-11T19:02:15Z"
+    "versionCode":  5022,
+    "versionName":  "0.9.0+5022",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5022/NamazVakti-5022.apk",
+    "sha256":  "3d3edb8a5326884bba185917354fb7e79428275ea1133522402e41b5b4476be4",
+    "notes":  "Okuma/Dinleme Planı: günde 1 sayfa hazır planlar, Her Gün Rastgele Konu planı (okunmayanlar bekler), yeni özet kartı ve Gün/Hafta/Ay/3 Ay İstatistik sayfası.",
+    "publishedAt":  "2026-12-12T07:50:42Z"
 }
