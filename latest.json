@@ -1,8 +1,8 @@
 {
-    "versionCode":  5023,
-    "versionName":  "0.9.0+5023",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5023/NamazVakti-5023.apk",
-    "sha256":  "73d26b4e3647fa6067078aabc8f43de6e9f24f4e069b235c69a48b38226257db",
-    "notes":  "Kutuphaneye Hadis Kitabi eklendi: Kutub-i Sitte, Riyazu\u0027s-Salihin ve el-Muvatta\u0027dan derlenen 3462 hadis, 16 ana konu basligi altinda. Her hadisin altinda kaynak kunyesi ve sihhat derecesi var. Konu listesi, e-kitap, arama, favori, not, vurgu ve okuma plani diger kitaplardaki gibi calisiyor.",
-    "publishedAt":  "2026-12-12T19:24:58Z"
+    "versionCode":  5024,
+    "versionName":  "0.9.0+5024",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5024/NamazVakti-5024.apk",
+    "sha256":  "c3da50df25b1de0a168d5cc07a6358063ee37d6d9e4a449e9e097b0b3d2534a0",
+    "notes":  "Yeni Kaza Takibi (Namaz ve Oruc), Zumrut tasarimi, akilli hesaplama sihirbazi, Takibe Bastan Basla ve alt menu guncellemesi",
+    "publishedAt":  "2026-12-14T19:03:09Z"
 }
