@@ -1,8 +1,8 @@
 {
-    "versionCode":  5025,
-    "versionName":  "0.9.0+5025",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5025/NamazVakti-5025.apk",
-    "sha256":  "d8d0ffe24749411b95073aeef5a6d9097154732e7bfb18dd99a830681ad1afba",
-    "notes":  "Surum 0.9.0+5025",
-    "publishedAt":  "2026-12-16T17:52:54Z"
+    "versionCode":  5026,
+    "versionName":  "0.9.0+5026",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5026/NamazVakti-5026.apk",
+    "sha256":  "07a01aad305ce1ce751dc474adc339dab053ba56724da8b7c693dddb26ce39d7",
+    "notes":  "Surum 0.9.0+5026",
+    "publishedAt":  "2026-12-17T17:14:44Z"
 }
