@@ -1,8 +1,8 @@
 {
-    "versionCode":  5038,
-    "versionName":  "0.9.0+5038",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5038/NamazVakti-5038.apk",
-    "sha256":  "30801a0b12f45f47d9d0d54fae31fe2e01b48a4f06e2f68ca3dd2fe0da85c973",
-    "notes":  "Surum 0.9.0+5038",
-    "publishedAt":  "2026-12-27T09:59:55Z"
+    "versionCode":  5039,
+    "versionName":  "0.9.0+5039",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5039/NamazVakti-5039.apk",
+    "sha256":  "97614e38e5ca1dbbfb5020544dd9f2f655894953b9ceb6c59ec0386d8730e3ff",
+    "notes":  "Eski Dini Gun widget\u0027i kaldirildi; ana ekranda yalniz yeni vakit widget\u0027i kaldi.",
+    "publishedAt":  "2026-12-27T12:38:56Z"
 }
