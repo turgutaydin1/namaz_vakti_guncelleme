@@ -1,8 +1,8 @@
 {
-    "versionCode":  5039,
-    "versionName":  "0.9.0+5039",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5039/NamazVakti-5039.apk",
-    "sha256":  "97614e38e5ca1dbbfb5020544dd9f2f655894953b9ceb6c59ec0386d8730e3ff",
-    "notes":  "Eski Dini Gun widget\u0027i kaldirildi; ana ekranda yalniz yeni vakit widget\u0027i kaldi.",
-    "publishedAt":  "2026-12-27T12:38:56Z"
+    "versionCode":  5040,
+    "versionName":  "0.9.0+5040",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5040/NamazVakti-5040.apk",
+    "sha256":  "11bbc340e984ce0a23b54c996152cd69839a892020712841b80210d3320b2dbe",
+    "notes":  "Dinimi Öğreniyorum yenilendi: yeni ana sayfa, Din Nedir? ve İman Esasları kitapları, İbadet Rehberleri menüsü, Pratik Hükümler ayrı sayfa.",
+    "publishedAt":  "2026-12-27T14:30:08Z"
 }
