@@ -1,8 +1,8 @@
 {
-    "versionCode":  5044,
-    "versionName":  "0.9.0+5044",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5044/NamazVakti-5044.apk",
-    "sha256":  "7dbdaf9a831afaa639d817fdd6f1c0155b42df2f34eb55993d596584d8211fcb",
-    "notes":  "Dini gün şeridi köşede dönüyor; ana ekran kartında tam tarih yazıyor.",
-    "publishedAt":  "2026-12-27T20:11:16Z"
+    "versionCode":  5045,
+    "versionName":  "0.9.0+5045",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5045/NamazVakti-5045.apk",
+    "sha256":  "d115c8ba9d93ffefd6ab973f8f55961ba2d2e998ad745cd1f61bbc6e6873db25",
+    "notes":  "Namaz Vakti + Dini Günler widget\u0027ı listede kendi önizlemesiyle görünüyor.",
+    "publishedAt":  "2026-12-27T20:25:30Z"
 }
