@@ -1,8 +1,8 @@
 {
-    "versionCode":  5046,
-    "versionName":  "0.9.0+5046",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5046/NamazVakti-5046.apk",
-    "sha256":  "3b61d93dd72b80530675d46db0165f5ca918c1749adbc81c44ebc907b9a1d913",
-    "notes":  "Dini gün widget\u0027ında yaklaşan gün: büyük kalan süre ve tam tarih.",
-    "publishedAt":  "2026-12-27T20:45:47Z"
+    "versionCode":  5047,
+    "versionName":  "0.9.0+5047",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5047/NamazVakti-5047.apk",
+    "sha256":  "6d2efbcc592145d1a642b47ac6f7c5afc81ba12b2d861dbd6488bf502a494e80",
+    "notes":  "Ana sayfadaki günün ayeti, hadisi, bilgisi ve sorusu artık tekrarsız rastgele; her açılışta ve Yeni ile değişiyor.",
+    "publishedAt":  "2026-12-27T21:22:16Z"
 }
