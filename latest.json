@@ -1,8 +1,8 @@
 {
-    "versionCode":  5041,
-    "versionName":  "0.9.0+5041",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5041/NamazVakti-5041.apk",
-    "sha256":  "b771523befcb47587c1a432bb10b079c166fdbc96a3ebecd5abe7353a6163af7",
-    "notes":  "Ana ekran dini gün kartı yenilendi; widget\u0027a dini gün satırı, iftar/sahur sayacı ve bölüm renk seçimi eklendi.",
-    "publishedAt":  "2026-12-27T19:05:56Z"
+    "versionCode":  5042,
+    "versionName":  "0.9.0+5042",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5042/NamazVakti-5042.apk",
+    "sha256":  "865c51c234aa8f53fdeb86f2bdc27f494804ec56174465af253c938339f16fd7",
+    "notes":  "Dini gün satırı ayrı bir widget oldu: \u0027Namaz Vakti + Dini Günler\u0027 (4x3). Standart vakit widget\u0027ı eskisi gibi.",
+    "publishedAt":  "2026-12-27T19:36:16Z"
 }
