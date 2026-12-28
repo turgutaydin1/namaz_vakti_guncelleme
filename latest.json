@@ -1,8 +1,8 @@
 {
-    "versionCode":  5048,
-    "versionName":  "0.9.0+5048",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5048/NamazVakti-5048.apk",
-    "sha256":  "6efbfd81fe16c941fb00d5759db5d09cb2e5d138ce03c729f5ac490a388cacac",
-    "notes":  "Dinimi Öğreniyorum yenilendi: yeni ana sayfa, kısa kitaplar kitap gibi açılıyor (Kaldığım Yere Ekle), okuma metni düz akıyor, rehber tabloları ve eksik maddeler düzeltildi.",
-    "publishedAt":  "2026-12-28T10:30:54Z"
+    "versionCode":  5049,
+    "versionName":  "0.9.0+5049",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5049/NamazVakti-5049.apk",
+    "sha256":  "74e088d34162e27c2fcaf1c28237ca2798a67e5a42cec7072e9368aa7d6c1017",
+    "notes":  "Widget\u0027lar istenen boya küçültülebiliyor, yazılar büyüdü; dini gün satırındaki şeritler kalktı.",
+    "publishedAt":  "2026-12-28T11:01:36Z"
 }
