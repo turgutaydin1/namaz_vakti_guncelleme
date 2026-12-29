@@ -1,8 +1,8 @@
 {
-    "versionCode":  5056,
-    "versionName":  "0.9.0+5056",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5056/NamazVakti-5056.apk",
-    "sha256":  "67436a6467c48b9183e3654f8fabe4b3a19fa6caee359e505d1f05b0718e2e95",
-    "notes":  "Günün Bilgisi kartı yeniden çevriliyor: Detay kartın arkasında açılır.\nGünün Sorusu\u0027nda şıklar doğrudan görünür.\nYeni sürümler yayınlandıktan sonra daha çabuk görünür.",
-    "publishedAt":  "2026-12-29T11:45:35Z"
+    "versionCode":  5057,
+    "versionName":  "0.9.0+5057",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5057/NamazVakti-5057.apk",
+    "sha256":  "71b2f21798b2445a3491b607bc73c6c01772ebc5da5f0f19859ec817726d300e",
+    "notes":  "Ana sayfa kısa kartla açılır; resimli kart yenilendi. Hadis, bilgi ve Hz. Muhammed ekranlarında kartlar aynı. Bütün paylaşımlar tek pencerede, 8 kart seçeneğiyle. Aynı güne gelen dini günler yan yana.",
+    "publishedAt":  "2026-12-29T15:42:33Z"
 }
