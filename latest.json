@@ -1,8 +1,8 @@
 {
-    "versionCode":  5052,
-    "versionName":  "0.9.0+5052",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5052/NamazVakti-5052.apk",
-    "sha256":  "f8963708b28e97e257cafbc3a3593349529badd2f547053ef380a6d03fbb4b8e",
-    "notes":  "Hz. Muhammed (SAV) sayfası yenilendi: fotoğraflı başlık, Ahlâkı/Şemâili/Sünneti/İsimleri kartı, Siyer Atlası, Günün Kıssası ve Günün Siyer Sorusu.",
-    "publishedAt":  "2026-12-29T09:18:59Z"
+    "versionCode":  5053,
+    "versionName":  "0.9.0+5053",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5053/NamazVakti-5053.apk",
+    "sha256":  "69f1149c53d607513fa9b4c4e8224babb5fcca1993117c39cf0429d21cc2ae87",
+    "notes":  "Widget alanı bazı telefonlarda da kısaltılabiliyor.",
+    "publishedAt":  "2026-12-29T09:32:17Z"
 }
