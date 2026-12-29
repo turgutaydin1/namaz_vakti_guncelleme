@@ -1,8 +1,8 @@
 {
-    "versionCode":  5050,
-    "versionName":  "0.9.0+5050",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5050/NamazVakti-5050.apk",
-    "sha256":  "562c8314c7abd5e771962c8bbc9993a74055a7927966a98e6ecb0b1a8c329fda",
-    "notes":  "Kısa kitaplardaki rehber tabloları İbadet Rehberi\u0027ndeki gibi sütunlu gösteriliyor.",
-    "publishedAt":  "2026-12-28T17:06:58Z"
+    "versionCode":  5051,
+    "versionName":  "0.9.0+5051",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5051/NamazVakti-5051.apk",
+    "sha256":  "f1172ae2c94d4a3bdd3ecd3d5ec07412ca0203124b0bfeb38f13aabc41d0dba6",
+    "notes":  "Bilgi Kartları sayfasındaki kartlar ana sayfadaki gibi Detay ile dönüyor.",
+    "publishedAt":  "2026-12-29T07:47:47Z"
 }
