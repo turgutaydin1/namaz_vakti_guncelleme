@@ -1,8 +1,8 @@
 {
-    "versionCode":  5054,
-    "versionName":  "0.9.0+5054",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5054/NamazVakti-5054.apk",
-    "sha256":  "c8db220b0f48e90b724a7698438e3bdafe230d2cce2129f0f521abe8ac3111e1",
-    "notes":  "Ana sayfa yenilendi: 10 hazır tema, 9 vakit kartı, 4 üçlü kart ve 5 günlük kart arasından seçim yapabilirsiniz (Ayarlar \u003e Ana Sayfa Görünümü).\nVakit kartını sağa sola kaydırarak değiştirebilir, bir kartı basılı tutup ana sayfadaki sırasını düzenleyebilirsiniz.\nResimli günlük kartta fotoğraf her açılışta değişir.",
-    "publishedAt":  "2026-12-29T11:25:42Z"
+    "versionCode":  5056,
+    "versionName":  "0.9.0+5056",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5056/NamazVakti-5056.apk",
+    "sha256":  "67436a6467c48b9183e3654f8fabe4b3a19fa6caee359e505d1f05b0718e2e95",
+    "notes":  "Günün Bilgisi kartı yeniden çevriliyor: Detay kartın arkasında açılır.\nGünün Sorusu\u0027nda şıklar doğrudan görünür.\nYeni sürümler yayınlandıktan sonra daha çabuk görünür.",
+    "publishedAt":  "2026-12-29T11:45:35Z"
 }
