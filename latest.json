@@ -1,8 +1,8 @@
 {
-    "versionCode":  5057,
-    "versionName":  "0.9.0+5057",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5057/NamazVakti-5057.apk",
-    "sha256":  "71b2f21798b2445a3491b607bc73c6c01772ebc5da5f0f19859ec817726d300e",
-    "notes":  "Ana sayfa kısa kartla açılır; resimli kart yenilendi. Hadis, bilgi ve Hz. Muhammed ekranlarında kartlar aynı. Bütün paylaşımlar tek pencerede, 8 kart seçeneğiyle. Aynı güne gelen dini günler yan yana.",
-    "publishedAt":  "2026-12-29T15:42:33Z"
+    "versionCode":  5058,
+    "versionName":  "0.9.0+5058",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5058/NamazVakti-5058.apk",
+    "sha256":  "47ae2915fbdbf435c33c3cad363138ce732ffbabcfb73998ca6e4fc6ce4a6bd4",
+    "notes":  "Surum 0.9.0+5058",
+    "publishedAt":  "2026-12-29T16:56:06Z"
 }
