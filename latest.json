@@ -1,8 +1,8 @@
 {
-    "versionCode":  5059,
-    "versionName":  "0.9.0+5059",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5059/NamazVakti-5059.apk",
-    "sha256":  "5123072a7c623ef4377c284f65023aac43052268895d9f56c53b8c119b203712",
-    "notes":  "Yedekleme ve geri yukleme (Google Drive ya da dosya). Vakit uyarilarinda vakit vakit ayar ve serbest dakika. Kaza takibinde gecmis borc ve sonradan kalanlar ayri. Zikirde titresim gucu ve tik sesi. Hava kutusu Meteoroloji\u0027yi acar. Sayfalara aciklama ve kullanim bilgisi.",
-    "publishedAt":  "2026-12-30T14:16:17Z"
+    "versionCode":  5060,
+    "versionName":  "0.9.0+5060",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5060/NamazVakti-5060.apk",
+    "sha256":  "8607ab064cb95143d74e7097fd58a28e2a1025d25d1fd287d58331dc55deeeba",
+    "notes":  "Sayfa aciklamalari artik baslik sagindaki yuvarlak unlem dugmesinden acilir. Onceki surumdeki yenilikler: yedekleme ve geri yukleme, vakit vakit uyari ayari, kaza takibinde gecmis borc ve sonradan kalanlar ayri, zikirde titresim gucu ve tik sesi, hava kutusu Meteoroloji\u0027yi acar.",
+    "publishedAt":  "2026-12-30T14:48:36Z"
 }
