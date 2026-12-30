@@ -1,8 +1,8 @@
 {
-    "versionCode":  5058,
-    "versionName":  "0.9.0+5058",
-    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5058/NamazVakti-5058.apk",
-    "sha256":  "47ae2915fbdbf435c33c3cad363138ce732ffbabcfb73998ca6e4fc6ce4a6bd4",
-    "notes":  "Surum 0.9.0+5058",
-    "publishedAt":  "2026-12-29T16:56:06Z"
+    "versionCode":  5059,
+    "versionName":  "0.9.0+5059",
+    "apkUrl":  "https://github.com/turgutaydin1/namaz_vakti_guncelleme/releases/download/v5059/NamazVakti-5059.apk",
+    "sha256":  "5123072a7c623ef4377c284f65023aac43052268895d9f56c53b8c119b203712",
+    "notes":  "Yedekleme ve geri yukleme (Google Drive ya da dosya). Vakit uyarilarinda vakit vakit ayar ve serbest dakika. Kaza takibinde gecmis borc ve sonradan kalanlar ayri. Zikirde titresim gucu ve tik sesi. Hava kutusu Meteoroloji\u0027yi acar. Sayfalara aciklama ve kullanim bilgisi.",
+    "publishedAt":  "2026-12-30T14:16:17Z"
 }
